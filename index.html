@@ -24,7 +24,12 @@ html{scroll-behavior:smooth}
 <div style="background: #121212; color: #F5F5F0; font-family: 'Archivo', sans-serif; overflow: hidden">
 
   <header style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-    <a href="#top" style="display: block"><img src="snappy-sounds-logo.png" alt="Snappy Sounds" style="width: 170px; height: auto; display: block"></a>
+    <a href="#top" aria-label="Snappy Sounds home" style="display: block"><span role="img" aria-label="Snappy Sounds" style="position: relative; display: block; width: 240px; aspect-ratio: 850.83 / 343.23">
+      <img src="logo/wave.png" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+      <img src="logo/type.png" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+      <canvas class="ss-globe" aria-hidden="true" style="position: absolute; left: 16.667%; top: 56.17%; width: 16.596%; height: 41.14%; border-radius: 50%; background: url(logo/globe-static.png) center / 100% 100% no-repeat"></canvas>
+      <img src="logo/wave-front.png" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+    </span></a>
     <nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; font-size: 16px; font-weight: 600">
       <a href="#services" style="color: #F5F5F0; text-decoration: none; padding: 12px 0">Services</a>
       <a href="#why" style="color: #F5F5F0; text-decoration: none; padding: 12px 0">Why us</a>
@@ -142,7 +147,12 @@ html{scroll-behavior:smooth}
   </section>
 
   <footer style="max-width: 1200px; margin: 0 auto; padding: 40px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; font-size: 15px; color: #B8B8B0">
-    <img src="snappy-sounds-logo.png" alt="Snappy Sounds" style="width: 140px; height: auto; display: block">
+    <span role="img" aria-label="Snappy Sounds" style="position: relative; display: block; width: 170px; aspect-ratio: 850.83 / 343.23">
+      <img src="logo/wave.png" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+      <img src="logo/type.png" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+      <canvas class="ss-globe" aria-hidden="true" style="position: absolute; left: 16.667%; top: 56.17%; width: 16.596%; height: 41.14%; border-radius: 50%; background: url(logo/globe-static.png) center / 100% 100% no-repeat"></canvas>
+      <img src="logo/wave-front.png" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+    </span>
     <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
       <div style="display: flex; gap: 10px">
           <a href="https://www.facebook.com/fayomi.oluwadare" target="_blank" rel="noopener" aria-label="Snappy Sounds on Facebook" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; background: #2A2A2A"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="#F5F5F0"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V9H7v3h2v9h3v-9h2.5l.5-3h-3V6.8c0-.5.3-.8.8-.8H15z"></path></svg></a>
@@ -153,5 +163,6 @@ html{scroll-behavior:smooth}
     </div>
   </footer>
 </div>
+<script src="logo/globe.js" defer></script>
 </body>
 </html>
