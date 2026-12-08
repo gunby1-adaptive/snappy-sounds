@@ -18,12 +18,16 @@ a{color:#F9BC30}a:hover{color:#FFFFFF}
 .btn:hover{filter:brightness(1.1)}
 .ssr{transform-box:fill-box;transform-origin:center;animation:ssPulse 6s ease-out infinite;opacity:0}
 @keyframes ssPulse{0%{transform:scale(1);opacity:.22}70%{transform:scale(2.2);opacity:0}100%{transform:scale(2.2);opacity:0}}
-@media (prefers-reduced-motion: reduce){.ssr{animation:none}}
+.ssorgan span{color:#F9BC30;animation:ssOrgan 7.5s ease-in-out infinite}
+.ssorgan .o2{animation-delay:-2.5s}.ssorgan .o3{animation-delay:-5s}
+@keyframes ssOrgan{0%,100%{color:#F9BC30;text-shadow:0 0 20px rgba(249,188,48,.55)}20%{color:#F69626;text-shadow:0 0 4px rgba(246,150,38,.15)}40%{color:#FF4D4D;text-shadow:0 0 22px rgba(255,77,77,.55)}60%{color:#3E9BFF;text-shadow:0 0 4px rgba(62,155,255,.15)}80%{color:#7BD83A;text-shadow:0 0 22px rgba(123,216,58,.5)}}
+@media (prefers-reduced-motion: reduce){.ssr{animation:none}.ssorgan span{animation:none}}
 @media (max-width: 700px){.ssgal{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.ssfeat{grid-row:span 1 !important;aspect-ratio:4/3}.sswide{grid-column:span 1 !important;aspect-ratio:4/3}.sswide.sslast{grid-column:span 2 !important;aspect-ratio:2/1}}
 .ssg{background:url(logo/globe-static.png) center / 100% 100% no-repeat}
 
 html{scroll-behavior:smooth}
 .ssintro{min-height:100svh !important}
+.sslogo{max-width:min(780px, calc((100svh - 470px) * 2.48)) !important}
 </style>
 </head>
 <body>
@@ -40,8 +44,9 @@ html{scroll-behavior:smooth}
     </nav>
   </header>
 
-  <section id="top" class="ssintro" style="position: relative; overflow: hidden; min-height: 720px; margin-top: -84px; padding: 108px 24px 88px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 40px; text-align: center">
-    <div style="position: relative; width: 100%; max-width: 1000px">
+  <section id="top" class="ssintro" style="position: relative; overflow: hidden; min-height: 720px; margin-top: -84px; padding: 108px 24px 88px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; text-align: center">
+    <h1 class="ssorgan" style="position: relative; z-index: 1; margin: 0; font-family: 'Archivo Black', sans-serif; font-weight: 400; font-size: clamp(2.4rem, 5.4vw, 4.6rem); line-height: 1; letter-spacing: -1px; text-wrap: balance"><span class="o1">Great</span> <span class="o2">sound.</span> <span class="o3">Anywhere.</span></h1>
+    <div class="sslogo" style="position: relative; width: 100%; max-width: 780px">
       <svg aria-hidden="true" viewBox="0 0 1000 1000" fill="none" style="position: absolute; left: 24.96%; top: 76.74%; width: 150%; height: auto; transform: translate(-50%, -50%); pointer-events: none"><circle cx="500" cy="500" r="190" stroke="#F9BC30" stroke-opacity="0.16" stroke-width="2"></circle><circle cx="500" cy="500" r="320" stroke="#F9BC30" stroke-opacity="0.07" stroke-width="2"></circle><circle class="ssr" cx="500" cy="500" r="150" stroke="#F9BC30" stroke-width="2"></circle></svg>
       <span role="img" aria-label="Snappy Sounds" style="position: relative; display: block; width: 100%; aspect-ratio: 850.83 / 343.23">
         <img src="logo/wave.png" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
@@ -50,8 +55,8 @@ html{scroll-behavior:smooth}
         <img src="logo/wave-front.png" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
       </span>
     </div>
-    <div style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 22px">
-      <div style="font-size: 15px; font-weight: 800; letter-spacing: 4px; text-transform: uppercase; color: #F9BC30">Mobile PA &amp; Audio Services</div>
+    <div style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 20px">
+      <div style="font-size: clamp(1.25rem, 3.4vw, 1.875rem); line-height: 1.25; font-weight: 800; letter-spacing: 0.2em; text-wrap: balance; text-transform: uppercase; color: #F9BC30">Mobile PA &amp; Audio Services</div>
       <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px">
         <a class="btn" href="tel:+14243092574" style="background: #F9BC30; color: #121212; text-decoration: none; font-weight: 800; font-size: 17px; padding: 16px 28px; border-radius: 999px">Call (424) 309-2574</a>
         <a class="btn" href="#gallery" style="border: 2px solid #F5F5F0; color: #F5F5F0; text-decoration: none; font-weight: 800; font-size: 17px; padding: 14px 26px; border-radius: 999px">See our setups</a>
@@ -66,9 +71,9 @@ html{scroll-behavior:smooth}
 
   <section id="about" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 80px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
     <div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
-      <div style="font-size: 15px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; color: #F9BC30">Mobile PA &amp; Audio Services</div>
-      <h1 style="margin: 0; font-family: 'Archivo Black', sans-serif; font-weight: 400; font-size: clamp(3rem, 7vw, 5.6rem); line-height: 0.96; letter-spacing: -1px; text-wrap: balance">Great sound. Anywhere.</h1>
-      <p style="margin: 0; font-size: 20px; line-height: 1.5; color: #D2D2CA; max-width: 520px">Professional gear. Easy to work with. Ideal sound for bands, DJs and more.</p>
+      <div style="font-size: 15px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; color: #F9BC30">What we do</div>
+      <h2 style="margin: 0; font-family: 'Archivo Black', sans-serif; font-weight: 400; font-size: clamp(2.4rem, 5vw, 4.2rem); line-height: 1; letter-spacing: -1px; text-wrap: balance">Bringing the studio live to you on stage.</h2>
+      <p style="margin: 0; font-size: 20px; line-height: 1.5; color: #D2D2CA; max-width: 560px">Mobile PA and live sound for parks, special events, clubs and gatherings. Professional gear, systems to fit your budget and a crew that&#39;s easy to work with. Ideal sound for bands, DJs and more.</p>
       <div style="display: flex; flex-wrap: wrap; gap: 14px; padding-top: 8px">
         <a class="btn" href="tel:+14243092574" style="background: #F9BC30; color: #121212; text-decoration: none; font-weight: 800; font-size: 17px; padding: 16px 28px; border-radius: 999px">Call (424) 309-2574</a>
         <a class="btn" href="mailto:Contact@snappysounds.com" style="border: 2px solid #F5F5F0; color: #F5F5F0; text-decoration: none; font-weight: 800; font-size: 17px; padding: 14px 26px; border-radius: 999px">Email us</a>
