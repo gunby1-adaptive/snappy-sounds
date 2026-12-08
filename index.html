@@ -16,29 +16,49 @@
 body{margin:0;background:#121212}
 a{color:#F9BC30}a:hover{color:#FFFFFF}
 .btn:hover{filter:brightness(1.1)}
+.ssr{transform-box:fill-box;transform-origin:center;animation:ssPulse 4s ease-out infinite;opacity:0}
+@keyframes ssPulse{0%{transform:scale(1);opacity:.45}100%{transform:scale(2.6);opacity:0}}
+@media (prefers-reduced-motion: reduce){.ssr{animation:none}}
+@media (max-width: 700px){.ssgal{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
+.ssg{background:url(logo/globe-static.png) center / 100% 100% no-repeat}
 
 html{scroll-behavior:smooth}
+.ssintro{min-height:100svh !important}
 </style>
 </head>
 <body>
 <div style="background: #121212; color: #F5F5F0; font-family: 'Archivo', sans-serif; overflow: hidden">
 
-  <header style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-    <a href="#top" aria-label="Snappy Sounds home" style="display: block"><span role="img" aria-label="Snappy Sounds" style="position: relative; display: block; width: 240px; aspect-ratio: 850.83 / 343.23">
-      <img src="logo/wave.png" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
-      <img src="logo/type.png" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
-      <canvas class="ss-globe" aria-hidden="true" style="position: absolute; left: 16.667%; top: 56.17%; width: 16.596%; height: 41.14%; border-radius: 50%; background: url(logo/globe-static.png) center / 100% 100% no-repeat"></canvas>
-      <img src="logo/wave-front.png" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
-    </span></a>
+  <header style="position: relative; z-index: 2; max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 16px">
     <nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; font-size: 16px; font-weight: 600">
       <a href="#services" style="color: #F5F5F0; text-decoration: none; padding: 12px 0">Services</a>
+      <a href="#gallery" style="color: #F5F5F0; text-decoration: none; padding: 12px 0">Gallery</a>
       <a href="#why" style="color: #F5F5F0; text-decoration: none; padding: 12px 0">Why us</a>
       <a href="#contact" style="color: #F5F5F0; text-decoration: none; padding: 12px 0">Contact</a>
       <a class="btn" href="#contact" style="background: #F9BC30; color: #121212; text-decoration: none; font-weight: 800; padding: 13px 22px; border-radius: 999px">Book now</a>
     </nav>
   </header>
 
-  <section id="top" style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 80px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+  <section id="top" class="ssintro" style="position: relative; overflow: hidden; min-height: 720px; margin-top: -84px; padding: 108px 24px 88px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 40px; text-align: center">
+    <div style="position: relative; width: 100%; max-width: 1000px">
+      <svg aria-hidden="true" viewBox="0 0 1000 1000" fill="none" style="position: absolute; left: 24.96%; top: 76.74%; width: 150%; height: auto; transform: translate(-50%, -50%); pointer-events: none"><circle cx="500" cy="500" r="170" stroke="#F9BC30" stroke-opacity="0.28" stroke-width="2"></circle><circle cx="500" cy="500" r="240" stroke="#F9BC30" stroke-opacity="0.18" stroke-width="2"></circle><circle cx="500" cy="500" r="310" stroke="#F9BC30" stroke-opacity="0.11" stroke-width="2"></circle><circle cx="500" cy="500" r="380" stroke="#F9BC30" stroke-opacity="0.06" stroke-width="2"></circle><circle class="ssr" cx="500" cy="500" r="150" stroke="#F9BC30" stroke-width="3" style="animation-delay: 0s"></circle><circle class="ssr" cx="500" cy="500" r="150" stroke="#F9BC30" stroke-width="3" style="animation-delay: 1s"></circle><circle class="ssr" cx="500" cy="500" r="150" stroke="#F9BC30" stroke-width="3" style="animation-delay: 2s"></circle><circle class="ssr" cx="500" cy="500" r="150" stroke="#F9BC30" stroke-width="3" style="animation-delay: 3s"></circle></svg>
+      <span role="img" aria-label="Snappy Sounds" style="position: relative; display: block; width: 100%; aspect-ratio: 850.83 / 343.23">
+        <img src="logo/wave.png" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+        <img src="logo/type.png" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+        <canvas class="ssg ss-globe" aria-hidden="true" style="position: absolute; left: 16.667%; top: 56.17%; width: 16.596%; height: 41.14%; border-radius: 50%"></canvas>
+        <img src="logo/wave-front.png" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+      </span>
+    </div>
+    <div style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 22px">
+      <div style="font-size: 15px; font-weight: 800; letter-spacing: 4px; text-transform: uppercase; color: #F9BC30">Mobile PA &amp; Audio Services</div>
+      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px">
+        <a class="btn" href="tel:+14243092574" style="background: #F9BC30; color: #121212; text-decoration: none; font-weight: 800; font-size: 17px; padding: 16px 28px; border-radius: 999px">Call (424) 309-2574</a>
+        <a class="btn" href="#gallery" style="border: 2px solid #F5F5F0; color: #F5F5F0; text-decoration: none; font-weight: 800; font-size: 17px; padding: 14px 26px; border-radius: 999px">See our setups</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 80px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
     <div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
       <div style="font-size: 15px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; color: #F9BC30">Mobile PA &amp; Audio Services</div>
       <h1 style="margin: 0; font-family: 'Archivo Black', sans-serif; font-weight: 400; font-size: clamp(3rem, 7vw, 5.6rem); line-height: 0.96; letter-spacing: -1px; text-wrap: balance">Great sound. Anywhere.</h1>
@@ -104,6 +124,25 @@ html{scroll-behavior:smooth}
     </div>
   </section>
 
+  <section id="gallery" style="max-width: 1200px; margin: 0 auto; padding: 0 24px 96px; display: flex; flex-direction: column; gap: 32px">
+    <div style="display: flex; flex-direction: column; gap: 14px; max-width: 720px">
+      <div style="font-size: 14px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; color: #F9BC30">Gallery</div>
+      <h2 style="margin: 0; font-family: 'Archivo Black', sans-serif; font-weight: 400; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.05">On the job.</h2>
+      <p style="margin: 0; font-size: 19px; line-height: 1.55; color: #D2D2CA">Outdoor stages, ballrooms and halls, set up and sounding right.</p>
+    </div>
+    <div class="ssgal" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
+      <img class="ssfeat" src="img/setup-01.jpg" alt="Snappy Sounds PA system on an outdoor park stage with a full band" style="grid-column: span 2; grid-row: span 2; width: 100%; height: 100%; object-fit: cover; border-radius: 14px; display: block">
+      <img src="img/setup-02.jpg" alt="Stage monitors and speaker stacks at an outdoor festival" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; display: block">
+      <img src="img/setup-03.jpg" alt="Band performing on an outdoor stage with Snappy Sounds speakers" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; display: block">
+      <img src="img/setup-04.jpg" alt="Keytar player on stage with the PA in the foreground" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; display: block">
+      <img src="img/setup-05.jpg" alt="Digital mixing console running a ballroom event" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; display: block">
+      <img src="img/setup-06.jpg" alt="Mixing desk view over a church service with screens and stage" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; display: block">
+      <img src="img/setup-07.jpg" alt="Speakers on stands and band setup in a conference hall" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; display: block">
+      <img src="img/setup-08.jpg" alt="Keyboards and speakers set for a banquet hall performance" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; display: block">
+      <img src="img/setup-09.jpg" alt="Speakers flanking a stage in a decorated event hall" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; display: block">
+    </div>
+  </section>
+
   <section id="why" style="background: #1A1A1A">
     <div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
       <h2 style="flex: 1 1 320px; margin: 0; font-family: 'Archivo Black', sans-serif; font-weight: 400; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.05">Why Snappy Sounds</h2>
@@ -150,7 +189,7 @@ html{scroll-behavior:smooth}
     <span role="img" aria-label="Snappy Sounds" style="position: relative; display: block; width: 170px; aspect-ratio: 850.83 / 343.23">
       <img src="logo/wave.png" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
       <img src="logo/type.png" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
-      <canvas class="ss-globe" aria-hidden="true" style="position: absolute; left: 16.667%; top: 56.17%; width: 16.596%; height: 41.14%; border-radius: 50%; background: url(logo/globe-static.png) center / 100% 100% no-repeat"></canvas>
+      <canvas class="ssg ss-globe" aria-hidden="true" style="position: absolute; left: 16.667%; top: 56.17%; width: 16.596%; height: 41.14%; border-radius: 50%"></canvas>
       <img src="logo/wave-front.png" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
     </span>
     <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
